@@ -143,7 +143,7 @@
     "@vitest/browser-playwright": "catalog:",
     "@vitest/coverage-v8": "catalog:",
     "astro": "catalog:",
-    "axe-core": "4.14.0",
+    "axe-core": "4.14.1",
     "msw": "3.0.6",
     "playwright": "1.65.0",
     "preact": "11.2.0",
